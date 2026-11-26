@@ -1,0 +1,21 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: sample-nginx-production
+  namespace: argocd
+spec:
+  project: default
+  source:
+    # Replace this with the URL of the repository containing gitops-config/.
+    repoURL: https://github.com/your-org/gitops-config.git
+    targetRevision: main
+    path: overlays/production
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: sample-nginx
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
