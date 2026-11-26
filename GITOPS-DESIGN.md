@@ -55,6 +55,3 @@ team's role grants `get`, `sync`, and (where needed) `override` only on
 applications in that project, for example `team-a/*`; it does not grant
 permissions on `team-b/*` or production administration. Project and RBAC
 changes themselves require platform-team review and Git history.
-
-
-## Evidence

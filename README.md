@@ -46,3 +46,17 @@ Before creating the Argo CD Application, update `repoURL` in
 `gitops-config` directory. If `gitops-config` is the repository root, keep the
 application path as `overlays/production`; if it is a subdirectory, update the
 path accordingly.
+
+## Evidence
+
+### Cluster
+![Cluster](01-cluster-running.png)
+
+### Kustomize
+![Kustomize](02-kustomize.png)
+
+### Deployment Status
+![Deployment Status](03-deployment-status.png)
+
+### Live Application
+![Live Application](04-live-application.png)
